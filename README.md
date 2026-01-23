@@ -4,15 +4,21 @@ This is a **simple calculator project** made using **HTML, CSS, and JavaScript**
 It can perform basic arithmetic operations like addition, subtraction, multiplication, and division.
 
 ---
+
 ## 🌐 Live Demo
 
 You can view and use the calculator live here:
 
 🔗 **Live Link:**  
 https://vivekcode12345.github.io/calculator-/
+---
 
-### How the Live Demo Works
-This project is deployed using **GitHub Pages**.  
+## 📸 Screenshot
+
+![Calculator](assets/calculator.png)
+
+
+---
 
 ## 📌 Features
 
@@ -36,17 +42,47 @@ This project is deployed using **GitHub Pages**.
 
 ## 📂 Project Structure
 
+```text
 calculator-/
-│
-├── index.html        
-│
+├── index.html
 ├── css/
-│   └── style.css    
-│
+│   └── style.css
 ├── js/
-│   └── script.js   
-│
+│   └── script.js
 ├── assets/
-│   └── images/      
-│
-└── README.md       
+│   └── calculator.png
+└── README.md
+```
+
+---
+
+🎯 Purpose of This Project
+
+Practice HTML, CSS, and JavaScript
+
+Understand DOM manipulation
+
+Learn basic calculator logic
+
+---
+
+Beginner-friendly web development project
+
+▶️ How to Run the Project
+
+1. Clone the repository:
+   git clone https://github.com/vivekcode12345/calculator-
+
+2. Open the project folder:
+   cd calculator-
+
+3. Open index.html in any web browser
+   (Chrome, Edge, Firefox, etc.)
+
+---
+👨‍💻 Author
+
+Vivek Verma
+
+GitHub: https://github.com/vivekcode12345
+
